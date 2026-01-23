@@ -139,12 +139,21 @@ fun CachePageScreen(
             ) {
                 Text(text = "Write Data")
             }
-            Text(
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.Center,
                 modifier = Modifier
-                    .padding(0.dp, 0.dp, 0.dp, 30.dp),
-                text = viewModel.writeDuration.toString(),
-                fontWeight = FontWeight.Bold
-            )
+                    .padding(0.dp, 0.dp, 0.dp, 30.dp)
+            ){
+                Text(
+                    text = "Write duration: ",
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = viewModel.writeDuration.toString(),
+                    fontWeight = FontWeight.Bold
+                )
+            }
             Button(
                 modifier = Modifier
                     .width(170.dp)
@@ -159,12 +168,22 @@ fun CachePageScreen(
             ) {
                 Text(text = "Read Data")
             }
-            Text(
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.Center,
                 modifier = Modifier
-                    .padding(0.dp, 0.dp, 0.dp, 10.dp),
-                text = viewModel.readDuration.toString(),
-                fontWeight = FontWeight.Bold
-            )
+                    .padding(0.dp, 0.dp, 0.dp, 10.dp)
+            ){
+                Text(
+                    text = "Read duration: ",
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = viewModel.readDuration.toString(),
+                    fontWeight = FontWeight.Bold
+                )
+            }
+
             /*Button(
                 modifier = Modifier
                     .width(170.dp)

@@ -171,20 +171,6 @@ fun MultiTaskPageScreen(
             ) {
                 Text(text = "Run tests")
             }
-            /*Button(
-                modifier = Modifier
-                    .width(170.dp)
-                    .height(65.dp)
-                    .padding(0.dp, 0.dp, 0.dp, 25.dp),
-                colors = androidx.compose.material.ButtonDefaults.buttonColors(
-                    backgroundColor = Color(0xFFF3E5F5),
-                    contentColor = Color(0xFF424242)
-                ),
-                shape = RoundedCornerShape(50),
-                onClick = { viewModel.addHeader() }
-            ) {
-                Text(text = "Add header")
-            }*/
         }
     }
 }

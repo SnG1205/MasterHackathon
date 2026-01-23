@@ -4,6 +4,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -103,19 +104,28 @@ fun CpuPageScreen(
                 onClick = { viewModel.solveForNQueens() }
             ) {
                 Text(
-                    text = "Start",
+                    text = "Run test",
                     fontWeight = FontWeight.Bold,
                     fontSize = 20.sp,
                     color = Color(0xFF512DA8)
                 )
             }
-            Text(
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.Center,
                 modifier = Modifier
-                    .padding(0.dp, 20.dp, 0.dp, 10.dp),
-                text = viewModel.duration.toString(),
-                fontWeight = FontWeight.Bold
-            )
-            OutlinedButton(
+                    .padding(0.dp, 20.dp, 0.dp, 10.dp)
+            ) {
+                Text(
+                    text = "Test duration: ",
+                    fontWeight = FontWeight.Bold
+                )
+                Text(
+                    text = viewModel.duration.toString(),
+                    fontWeight = FontWeight.Bold
+                )
+            }
+            /*OutlinedButton(
                 modifier = Modifier
                     .width(170.dp)
                     .height(85.dp)
@@ -136,7 +146,7 @@ fun CpuPageScreen(
                     fontSize = 13.sp,
                     color = Color(0xFF424242)
                 )
-            }
+            }*/
             OutlinedButton(
                 modifier = Modifier
                     .width(170.dp)

@@ -19,7 +19,7 @@ object AppModule {
         return Room.databaseBuilder(
             app,
             BenchmarkDatabase::class.java,
-            "bank_db"
+            "benchmark_db"
         )
             .build()
     }
@@ -29,11 +29,4 @@ object AppModule {
     fun provideBankRepository(db: BenchmarkDatabase): BenchmarkRepository{
         return BenchmarkRepository(db.dao)
     }
-
-    /*object MIGRATION: Migration(2, 3) {
-        override fun migrate(db: SupportSQLiteDatabase) {
-            db.execSQL("DROP TABLE stocks")
-            db.execSQL("CREATE TABLE stocks (id INTEGER PRIMARY KEY, clientId INTEGER NOT NULL, symbols TEXT NOT NULL, price REAL NOT NULL, amount INTEGER NOT NULL);")
-        }
-    }*/
 }
